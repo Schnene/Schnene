@@ -2,8 +2,11 @@
 💻 Software Engineering Student
 
 🌱 Learning C++ & Algorithms
+
 🚀 Building impactful web applications
+
 🍳 Cooking, Baking & Creating
+
 ✨ Turning ideas into code
 
 She/Her
